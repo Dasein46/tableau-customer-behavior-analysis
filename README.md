@@ -20,6 +20,16 @@
 
 ![Дашборд покупательского поведения](screenshots/dashboard.png)
 
+<details>
+<summary><b>Посмотреть мобильную версию дашборда</b></summary>
+
+<p align="center">
+  <img src="screenshots/mobile.png" width="350"
+       alt="Мобильная версия дашборда">
+</p>
+
+</details>
+
 ## Бизнес-задача
 
 Определить, насколько выручка интернет-магазина зависит
